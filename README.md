@@ -1,27 +1,139 @@
-# 💫 About Me:
-### 👋 Hi, I'm Sujal Salunkhe!<br><br>🎓 Second year B.Tech student specializing in **Artificial Intelligence & Machine Learning (AIML)**.<br><br>💻 I'm an aspiring Software Developer and AI enthusiast passionate about building innovative, real-world solutions through technology.<br><br>- 🔭 Currently working on AI-powered applications and web development projects.<br>- 🌱 Learning Data Structures & Algorithms, Python, C++, and Machine Learning.<br>- 🚀 Interested in Artificial Intelligence, Web Development, and Open Source.<br>- 🏆 Participating in hackathons and collaborating with developers to solve real-world problems.<br>- 🤝 Always open to learning, collaboration, and exploring new technologies.<br><br>**My Goal:** To become a skilled AI engineer and build technology that creates a meaningful impact.
 
+<!-- ================================= -->
+<!-- SUJAL SALUNKHE | GITHUB PROFILE   -->
+<!-- ================================= -->
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/isujal.salunkhe) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sujal-salunkhe212121) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/sujalsalunkhe158) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@mathswithsujal) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@SujalSalunkhe) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sujalsalunkhe158@gmail.com) 
+<div align="center">
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![CrateDB](https://img.shields.io/badge/CrateDB-009DC7?style=for-the-badge&logo=CrateDB&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SurrealDB](https://img.shields.io/badge/SurrealDB-FF00A0?style=for-the-badge&logo=surrealdb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=sujalsalunkhe158&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=sujalsalunkhe158&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=sujalsalunkhe158&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+# SUJAL SALUNKHE
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=sujalsalunkhe158&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+### B.Tech Student | Artificial Intelligence & Machine Learning
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+**Turning Ideas into Impact.**
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=sujalsalunkhe158&limit=5&theme=dark&combine_all_yearly_contributions=true)
+[![GitHub](https://img.shields.io/badge/GitHub-sujalsalunkhe158-181717?style=for-the-badge&logo=github)](https://github.com/sujalsalunkhe158)
+[![Profile Views](https://komarev.com/ghpvc/?username=sujalsalunkhe158&style=for-the-badge&color=247BFF)](https://github.com/sujalsalunkhe158)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=sujalsalunkhe158&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- HERO SECTION -->
+<p align="center">
+  <img src="assets/hero.svg"
+       width="100%"
+       alt="Sujal Salunkhe Hero"/>
+</p>
+
+<p align="center">
+  <img src="assets/id.png"
+       width="220"
+       alt="Sujal Salunkhe"/>
+</p>
+
+<!-- ABOUT SECTION -->
+<p align="center">
+  <img src="assets/about-life.svg" width="100%" alt="About Sujal"/>
+</p>
+
+<!-- TECHNOLOGY SECTION -->
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Technology Stack"/>
+</p>
+
+<!-- DIGITAL ID SECTION -->
+<p align="center">
+  <img src="assets/id-dashboard.svg" width="100%" alt="Developer Identity Card"/>
+</p>
+
+<!-- CONNECT CHARACTER -->
+<p align="center">
+  <img src="assets/right_pointing.png"
+       width="280"
+       alt="Sujal character"/>
+</p>
+
+<!-- CONNECT SECTION -->
+<p align="center">
+  <img src="assets/connect.svg"
+       width="100%"
+       alt="Connect With Sujal"/>
+</p>
+---
+
+## ABOUT ME
+
+- 🎓 B.Tech AIML Student at DYP-ATU.
+- 💻 Interested in Artificial Intelligence and Machine Learning.
+- ☁️ Captain of AWS Student Builder Group at DYP-ATU.
+- 🌱 Learning and building practical technology solutions.
+- 🏏 State-level cricket player.
+- 🚀 Interested in hackathons, innovation and open source.
+
+## FEATURED PROJECTS
+
+### KrishiMitra AI
+AI-powered assistant designed to help farmers access agricultural information and services.
+
+[Explore KrishiMitra AI](https://krishimitra-ai-tybb.onrender.com)
+
+### CiviSense
+Sanitation Risk Prediction Engine prototype using data-driven risk assessment.
+
+
+---
+
+# MY PROJECTS
+
+
+A collection of projects where I experiment, learn, and build practical solutions.
+
+### 01. 2027 Personal Growth Tracker
+A personal growth dashboard designed to track learning, productivity, fitness, and personal development throughout 2027.
+
+[![View Repository](https://img.shields.io/badge/GitHub-View_Repository-247BFF?style=for-the-badge&logo=github)](https://github.com/sujalsalunkhe158/2027-personal-growth-tracker)
+
+---
+
+### 02. DSA Progress Tracker
+A personal DSA learning and progress-tracking dashboard following a C++ roadmap.
+
+[![View Repository](https://img.shields.io/badge/GitHub-View_Repository-247BFF?style=for-the-badge&logo=github)](https://github.com/sujalsalunkhe158/DSA-Progress-Tracker)
+
+---
+
+### 03. AI Question Bank Generator
+A web-based AI/NLP project that analyzes previous-year question paper patterns and generates balanced, non-repetitive examination papers from a structured question bank.
+
+[![View Repository](https://img.shields.io/badge/GitHub-View_Repository-247BFF?style=for-the-badge&logo=github)](https://github.com/sujalsalunkhe158/ai-question-bank-generator)
+
+---
+
+<p align="center">
+  <b>MORE PROJECTS COMING SOON.</b>
+</p>
+
+
+## GITHUB STATISTICS
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sujalsalunkhe158&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sujalsalunkhe158&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+## CONNECT WITH ME
+
+<p align="center">
+  <a href="https://github.com/sujalsalunkhe158">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Learn. Build. Innovate. Lead.</i>
+</p>

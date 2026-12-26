@@ -1,0 +1,151 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="620"
+     viewBox="0 0 1200 620">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="100%" stop-color="#111D32"/>
+    </linearGradient>
+
+    <linearGradient id="blue">
+      <stop offset="0%" stop-color="#247BFF"/>
+      <stop offset="100%" stop-color="#43B4FF"/>
+    </linearGradient>
+
+    <linearGradient id="red">
+      <stop offset="0%" stop-color="#FF354F"/>
+      <stop offset="100%" stop-color="#FF7184"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="620" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="7" fill="url(#blue)"/>
+
+  <!-- Header -->
+  <text x="65" y="65" fill="#247BFF"
+        font-family="monospace" font-size="15"
+        letter-spacing="3">05 / LET'S CONNECT</text>
+
+  <text x="65" y="125" fill="#F4F7FF"
+        font-family="Arial" font-size="43"
+        font-weight="bold">LET'S BUILD SOMETHING.</text>
+
+  <text x="65" y="165" fill="#91A2BB"
+        font-family="Arial" font-size="18">
+    Ideas grow when people connect.
+  </text>
+
+  <!-- Character panel -->
+  <rect x="55" y="205" width="440" height="340"
+        rx="22" fill="#101D32"
+        stroke="#263D5D" stroke-width="2"/>
+
+  <rect x="55" y="205" width="440" height="5"
+        rx="2" fill="url(#red)"/>
+
+  <image xlink:href="right_pointing.png"
+         x="85" y="215"
+         width="390" height="315"
+         preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Character caption -->
+  <text x="275" y="570" fill="#71839D"
+        font-family="monospace" font-size="12"
+        text-anchor="middle">
+    FIND ME ACROSS THE INTERNET
+  </text>
+
+  <!-- Social cards -->
+  <g font-family="Arial">
+
+    <!-- GitHub -->
+    <rect x="545" y="205" width="590" height="75"
+          rx="14" fill="#111D30" stroke="#263D5D"/>
+
+    <circle cx="585" cy="242" r="21" fill="#1D3454"/>
+    <text x="585" y="249" fill="#F4F7FF"
+          font-size="20" text-anchor="middle"
+          font-weight="bold">G</text>
+
+    <text x="625" y="237" fill="#F4F7FF"
+          font-size="19" font-weight="bold">GitHub</text>
+
+    <text x="625" y="260" fill="#91A2BB"
+          font-size="14">sujalsalunkhe158</text>
+
+    <text x="1090" y="250" fill="#247BFF"
+          font-size="24" text-anchor="middle">→</text>
+
+    <!-- LinkedIn -->
+    <rect x="545" y="300" width="590" height="75"
+          rx="14" fill="#111D30" stroke="#263D5D"/>
+
+    <circle cx="585" cy="337" r="21" fill="#1D3454"/>
+    <text x="585" y="344" fill="#43B4FF"
+          font-size="20" text-anchor="middle"
+          font-weight="bold">in</text>
+
+    <text x="625" y="332" fill="#F4F7FF"
+          font-size="19" font-weight="bold">LinkedIn</text>
+
+    <text x="625" y="355" fill="#91A2BB"
+          font-size="14">Professional network</text>
+
+    <text x="1090" y="345" fill="#247BFF"
+          font-size="24" text-anchor="middle">→</text>
+
+    <!-- Instagram -->
+    <rect x="545" y="395" width="590" height="75"
+          rx="14" fill="#111D30" stroke="#263D5D"/>
+
+    <circle cx="585" cy="432" r="21" fill="#3B2342"/>
+    <text x="585" y="440" fill="#FF7184"
+          font-size="22" text-anchor="middle"
+          font-weight="bold">◎</text>
+
+    <text x="625" y="427" fill="#F4F7FF"
+          font-size="19" font-weight="bold">Instagram</text>
+
+    <text x="625" y="450" fill="#91A2BB"
+          font-size="14">Photos &amp; updates</text>
+
+    <text x="1090" y="440" fill="#FF5268"
+          font-size="24" text-anchor="middle">→</text>
+
+    <!-- YouTube -->
+    <rect x="545" y="490" width="590" height="75"
+          rx="14" fill="#111D30" stroke="#263D5D"/>
+
+    <circle cx="585" cy="527" r="21" fill="#432331"/>
+    <text x="585" y="534" fill="#FF5268"
+          font-size="19" text-anchor="middle"
+          font-weight="bold">▶</text>
+
+    <text x="625" y="522" fill="#F4F7FF"
+          font-size="19" font-weight="bold">YouTube</text>
+
+    <text x="625" y="545" fill="#91A2BB"
+          font-size="14">Maths With Sujal</text>
+
+    <text x="1090" y="535" fill="#FF5268"
+          font-size="24" text-anchor="middle">→</text>
+
+  </g>
+
+  <!-- Footer -->
+  <path d="M65 590 H1135" stroke="#263D5D"/>
+
+  <text x="65" y="610" fill="#71839D"
+        font-family="monospace" font-size="12">
+    BUILD. SHARE. GROW.
+  </text>
+
+  <text x="1135" y="610" fill="#247BFF"
+        font-family="monospace" font-size="12"
+        text-anchor="end">05 / 05</text>
+
+</svg>

@@ -1,0 +1,153 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="570"
+     viewBox="0 0 1200 570">
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="100%" stop-color="#111D32"/>
+    </linearGradient>
+
+    <linearGradient id="blue">
+      <stop offset="0%" stop-color="#247BFF"/>
+      <stop offset="100%" stop-color="#43B4FF"/>
+    </linearGradient>
+
+    <linearGradient id="red">
+      <stop offset="0%" stop-color="#FF354F"/>
+      <stop offset="100%" stop-color="#FF7184"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="570" rx="20" fill="url(#background)"/>
+
+  <rect x="0" y="0" width="1200" height="7" fill="url(#blue)"/>
+
+  <!-- Header -->
+  <text x="65" y="65" fill="#247BFF"
+        font-family="monospace" font-size="15"
+        letter-spacing="3">01 / ABOUT MY JOURNEY</text>
+
+  <text x="65" y="125" fill="#F4F7FF"
+        font-family="Arial" font-size="43"
+        font-weight="bold">BEYOND THE CODE.</text>
+
+  <text x="65" y="165" fill="#91A2BB"
+        font-family="Arial" font-size="19">
+    A curious mind. A builder's mindset. A vision to create.
+  </text>
+
+  <!-- Card 1: Education -->
+  <rect x="65" y="215" width="520" height="125"
+        rx="17" fill="#111D30" stroke="#263D5D"/>
+
+  <rect x="65" y="215" width="5" height="125"
+        rx="2" fill="#247BFF"/>
+
+  <text x="95" y="255" fill="#247BFF"
+        font-family="monospace" font-size="14">
+    EDUCATION
+  </text>
+
+  <text x="95" y="292" fill="#F4F7FF"
+        font-family="Arial" font-size="23"
+        font-weight="bold">
+    B.Tech in AIML
+  </text>
+
+  <text x="95" y="320" fill="#A5B4CA"
+        font-family="Arial" font-size="16">
+    DYP-ATU | 2025 – 2029
+  </text>
+
+  <!-- Card 2: Leadership -->
+  <rect x="615" y="215" width="520" height="125"
+        rx="17" fill="#111D30" stroke="#263D5D"/>
+
+  <rect x="615" y="215" width="5" height="125"
+        rx="2" fill="#FF354F"/>
+
+  <text x="645" y="255" fill="#FF5268"
+        font-family="monospace" font-size="14">
+    LEADERSHIP
+  </text>
+
+  <text x="645" y="292" fill="#F4F7FF"
+        font-family="Arial" font-size="23"
+        font-weight="bold">
+    Community Captain
+  </text>
+
+  <text x="645" y="320" fill="#A5B4CA"
+        font-family="Arial" font-size="16">
+    AWS Student Builder Group | DYP-ATU
+  </text>
+
+  <!-- Card 3: Projects -->
+  <rect x="65" y="370" width="520" height="125"
+        rx="17" fill="#111D30" stroke="#263D5D"/>
+
+  <rect x="65" y="370" width="5" height="125"
+        rx="2" fill="#247BFF"/>
+
+  <text x="95" y="410" fill="#247BFF"
+        font-family="monospace" font-size="14">
+    BUILDING
+  </text>
+
+  <text x="95" y="448" fill="#F4F7FF"
+        font-family="Arial" font-size="22"
+        font-weight="bold">
+    KrishiMitra AI
+  </text>
+
+  <text x="95" y="475" fill="#A5B4CA"
+        font-family="Arial" font-size="16">
+    CiviSense | AI &amp; Social Impact
+  </text>
+
+  <!-- Card 4: Interests -->
+  <rect x="615" y="370" width="520" height="125"
+        rx="17" fill="#111D30" stroke="#263D5D"/>
+
+  <rect x="615" y="370" width="5" height="125"
+        rx="2" fill="#FF354F"/>
+
+  <text x="645" y="410" fill="#FF5268"
+        font-family="monospace" font-size="14">
+    INTERESTS
+  </text>
+
+  <text x="645" y="448" fill="#F4F7FF"
+        font-family="Arial" font-size="22"
+        font-weight="bold">
+    AI • Technology • Cricket
+  </text>
+
+  <text x="645" y="475" fill="#A5B4CA"
+        font-family="Arial" font-size="16">
+    Learn. Experiment. Create.
+  </text>
+
+  <!-- Footer -->
+  <path d="M65 525 H1135" stroke="#263D5D"/>
+
+  <text x="65" y="550" fill="#71839D"
+        font-family="monospace" font-size="13">
+    ALWAYS BUILDING SOMETHING NEW.
+  </text>
+
+  <text x="1135" y="550" fill="#247BFF"
+        text-anchor="end" font-family="monospace"
+        font-size="13">02 / 05</text>
+
+  <!-- Subtle animated accent -->
+  <circle cx="1100" cy="75" r="5" fill="#FF354F">
+    <animate attributeName="opacity"
+             values="0.3;1;0.3"
+             dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+</svg>
