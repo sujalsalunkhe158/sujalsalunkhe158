@@ -117,12 +117,14 @@ A web-based AI/NLP project that analyzes previous-year question paper patterns a
 ## GITHUB STATISTICS
 
 
+
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=sujalsalunkhe158&show_icons=true&theme=tokyonight"
+    src="https://github-stats-extended.vercel.app/api?username=sujalsalunkhe158&show_icons=true&theme=tokyonight"
     alt="GitHub Statistics"
   />
 </p>
+
 
 
 <p align="center">
